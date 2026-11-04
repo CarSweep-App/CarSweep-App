@@ -14,6 +14,13 @@ Die alte Adresse https://carsweep-app.github.io/CarSweep-App/ leitet hierher wei
 gängiger KI-Bots aus. Beides gilt nur für die GitHub-Pages-Domain, nicht für die Dateiansicht
 im Repository selbst.
 
+## Nutzungsbedingungen (`eula/`)
+
+`/eula/` enthält die Nutzungsbedingungen der Android-App auf Deutsch (maßgeblich) und Englisch, dazu
+Widerrufsbelehrung und Muster-Widerrufsformular im Wortlaut von Anlage 1 und 2 zu Art. 246a EGBGB.
+Für das iPhone gilt Apples Standard-EULA. Diese Adresse gehört in die Play Console (App-Inhalte).
+Ändert sich der Text: Stand-Datum anpassen, die englische Fassung mitziehen.
+
 ## Anleitungen (`guides/`)
 
 Englische Schritt-für-Schritt-Anleitungen mit Screenshots, verlinkt von der Startseite:
