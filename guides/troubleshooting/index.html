@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet">
+<meta name="referrer" content="no-referrer">
+<title>Troubleshooting – CarSweep</title>
+<meta name="description" content="What to do when the stereo stays silent, the sound comes out of the phone or a measurement looks wrong.">
+<link rel="stylesheet" href="/site.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/">CarSweep</a>
+    <nav aria-label="CarSweep">
+      <a href="/guides/">Guides</a>
+      <a class="wide" href="/guides/expert-mode/">Expert mode</a>
+      <a class="wide" href="/guides/eq-designer/">EQ Designer</a>
+      <a class="wide" href="/guides/troubleshooting/" aria-current="page">Troubleshooting</a>
+      <a href="/#support">Support</a>
+      <a href="/#impressum">Imprint</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+<p class="crumbs"><a href="/guides/">Guides</a> › Troubleshooting</p>
+<h1>Troubleshooting</h1>
+<p class="lead">Most problems come from the connection between the phone and the stereo, not from the
+measurement itself. Find your symptom below. Everything here works the same on iPhone and Android.</p>
+
+<nav class="box toc" aria-label="Problems">
+  <h3>Problems</h3>
+  <ol>
+    <li><a href="#silent">The stereo stays silent</a></li>
+    <li><a href="#phone-speaker">The sound comes out of the phone</a></li>
+    <li><a href="#first-try">The first measurement is silent, the second works</a></li>
+    <li><a href="#8khz">The curve drops off around 8 kHz</a></li>
+    <li><a href="#no-signal">“No signal detected” or an orange SNR</a></li>
+    <li><a href="#bass">The bass changes between measurements</a></li>
+    <li><a href="#umik">The measurement microphone isn't found</a></li>
+    <li><a href="#cut-off">“The recording ended before the sweep finished”</a></li>
+  </ol>
+</nav>
+
+<section class="section" id="silent">
+  <h2>The stereo stays silent</h2>
+  <p>You start a measurement or the pink noise, the phone shows your stereo as the output, but nothing
+  comes out of the speakers. Music from Spotify or a podcast app plays fine. This happens with some head
+  units, for example several Sony XAV models.</p>
+  <p><b>Why:</b> These stereos mute Bluetooth audio while the phone reports that nothing is playing.
+  Music apps report “playing”. CarSweep is a measurement app and by default doesn't.</p>
+  <div class="box">
+    <h3>Fix: turn on “Report playback to the stereo”</h3>
+    <ol>
+      <li>On the CarSweep start screen, tap the <b>gear icon</b> at the top right (Settings).</li>
+      <li>Under <b>Playback</b>, switch on <b>Report playback to the stereo</b>.</li>
+      <li>Go back and measure again.</li>
+    </ol>
+    <p class="tip">While measuring, CarSweep now tells the stereo it is playing, like a music app does,
+    and shows up on the lock screen. The setting is off by default, because most stereos don't need
+    it.</p>
+  </div>
+  <p>Still silent? Check these too:</p>
+  <ul>
+    <li>The stereo's <b>source</b> is set to Bluetooth (or BT Audio), not radio or USB. Playing a few
+    seconds of music from another app is a quick way to switch it.</li>
+    <li>The phone is connected by <b>Bluetooth audio</b>, not CarPlay or Android Auto. Over CarPlay and
+    Android Auto, the recording can go through the car's hands-free microphone (see
+    <a href="#8khz">below</a>).</li>
+    <li>The volume on the stereo is turned up. Start low and go up step by step: test signals can be
+    loud.</li>
+  </ul>
+</section>
+
+<section class="section" id="phone-speaker">
+  <h2>The sound comes out of the phone</h2>
+  <p>The output line shows iPhone, Speaker or Phone speaker. On iPhone, tap the AirPlay icon in the
+  setup and pick your car's Bluetooth. On Android, connect the car in the phone's Bluetooth settings and
+  check that media audio is on for it.</p>
+</section>
+
+<section class="section" id="first-try">
+  <h2>The first measurement is silent, the second works</h2>
+  <p>Many Bluetooth receivers go to sleep when nothing plays and need a moment to wake up. CarSweep plays
+  a short, quiet noise before the sweep to wake them, but some stereos are slower than that. Measure again
+  right away: while the connection is awake, the next sweep comes through. If it keeps happening, also try
+  <a href="#silent">Report playback to the stereo</a>.</p>
+</section>
+
+<section class="section" id="8khz">
+  <h2>The curve drops off around 8 kHz</h2>
+  <p>The recording went through the car's hands-free microphone, which hears nothing above about 8 kHz.
+  This usually happens when CarPlay or Android Auto is connected. Switch the stereo to Bluetooth audio
+  and measure again. The source line under the graph shows which microphone was used.</p>
+</section>
+
+<section class="section" id="no-signal">
+  <h2>“No signal detected” or an orange SNR</h2>
+  <p>The sweep didn't reach the microphone loud enough compared to the noise in the car. Check that the
+  output shows your car, turn the stereo up a few steps, switch off the engine and the fan, close the
+  windows and measure again. <b>Set level</b> on the start screen tells you when the volume is right.</p>
+</section>
+
+<section class="section" id="bass">
+  <h2>The bass changes between measurements</h2>
+  <p>Below about 300 Hz, moving the phone by a hand's width changes the curve by several dB. Hold the
+  phone where your head is when you drive, keep it in the same place for every measurement, and compare
+  with 1/3-octave smoothing. In Expert mode, 2 – 3 averages help.</p>
+</section>
+
+<section class="section" id="umik">
+  <h2>The measurement microphone isn't found</h2>
+  <ul>
+    <li><b>iPhone with Lightning:</b> a plain USB-C-to-Lightning cable doesn't power the microphone. Use
+    Apple's Lightning to USB 3 Camera Adapter (with power connected) or a similar powered adapter.</li>
+    <li><b>iPhone with USB-C and Android:</b> plug the microphone in directly or through a USB-C adapter.</li>
+    <li>Pick it under <b>Microphone</b> in the settings. External microphones and calibration files are
+    part of CarSweep Pro <span class="pro">PRO</span>. More in the
+    <a href="/guides/expert-mode/#microphone">Expert mode guide</a>.</li>
+  </ul>
+</section>
+
+<section class="section" id="cut-off">
+  <h2>“The recording ended before the sweep finished”</h2>
+  <p>The Bluetooth delay was longer than the recording reserve, so the top of the range is missing.
+  Measure again. If it keeps happening, write to us with your phone and stereo model.</p>
+</section>
+
+<p class="tip">Still stuck? Write to <a href="mailto:help@carsweep.app">help@carsweep.app</a> with your
+phone model, your stereo and a screenshot of the analysis with the source line under the graph.</p>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p><a href="/#impressum">Imprint</a> · <a href="/#datenschutz">Privacy</a> · <a href="/eula/">EULA</a> · <a href="mailto:help@carsweep.app">help@carsweep.app</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
